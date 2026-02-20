@@ -1,0 +1,14 @@
+C:\Users\enrri\Documents\Tareas_del_itla\Tarea-en-vivo-6\bin\Debug\net7.0\Tarea-en-vivo-6.exe
+C:\Users\enrri\Documents\Tareas_del_itla\Tarea-en-vivo-6\bin\Debug\net7.0\Tarea-en-vivo-6.deps.json
+C:\Users\enrri\Documents\Tareas_del_itla\Tarea-en-vivo-6\bin\Debug\net7.0\Tarea-en-vivo-6.runtimeconfig.json
+C:\Users\enrri\Documents\Tareas_del_itla\Tarea-en-vivo-6\bin\Debug\net7.0\Tarea-en-vivo-6.dll
+C:\Users\enrri\Documents\Tareas_del_itla\Tarea-en-vivo-6\bin\Debug\net7.0\Tarea-en-vivo-6.pdb
+C:\Users\enrri\Documents\Tareas_del_itla\Tarea-en-vivo-6\obj\Debug\net7.0\Tarea-en-vivo-6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\enrri\Documents\Tareas_del_itla\Tarea-en-vivo-6\obj\Debug\net7.0\Tarea-en-vivo-6.AssemblyInfoInputs.cache
+C:\Users\enrri\Documents\Tareas_del_itla\Tarea-en-vivo-6\obj\Debug\net7.0\Tarea-en-vivo-6.AssemblyInfo.cs
+C:\Users\enrri\Documents\Tareas_del_itla\Tarea-en-vivo-6\obj\Debug\net7.0\Tarea-en-vivo-6.csproj.CoreCompileInputs.cache
+C:\Users\enrri\Documents\Tareas_del_itla\Tarea-en-vivo-6\obj\Debug\net7.0\Tarea-en-vivo-6.dll
+C:\Users\enrri\Documents\Tareas_del_itla\Tarea-en-vivo-6\obj\Debug\net7.0\refint\Tarea-en-vivo-6.dll
+C:\Users\enrri\Documents\Tareas_del_itla\Tarea-en-vivo-6\obj\Debug\net7.0\Tarea-en-vivo-6.pdb
+C:\Users\enrri\Documents\Tareas_del_itla\Tarea-en-vivo-6\obj\Debug\net7.0\Tarea-en-vivo-6.genruntimeconfig.cache
+C:\Users\enrri\Documents\Tareas_del_itla\Tarea-en-vivo-6\obj\Debug\net7.0\ref\Tarea-en-vivo-6.dll
