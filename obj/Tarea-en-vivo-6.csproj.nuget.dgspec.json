@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "c:\\Users\\enrri\\Documents\\Tareas_del_itla\\Tarea-en-vivo-6\\Tarea-en-vivo-6.csproj": {}
+    "C:\\Users\\enrri\\Documents\\Tareas_del_itla\\Tarea-en-vivo-6\\Tarea-en-vivo-6.csproj": {}
   },
   "projects": {
-    "c:\\Users\\enrri\\Documents\\Tareas_del_itla\\Tarea-en-vivo-6\\Tarea-en-vivo-6.csproj": {
+    "C:\\Users\\enrri\\Documents\\Tareas_del_itla\\Tarea-en-vivo-6\\Tarea-en-vivo-6.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "c:\\Users\\enrri\\Documents\\Tareas_del_itla\\Tarea-en-vivo-6\\Tarea-en-vivo-6.csproj",
+        "projectUniqueName": "C:\\Users\\enrri\\Documents\\Tareas_del_itla\\Tarea-en-vivo-6\\Tarea-en-vivo-6.csproj",
         "projectName": "Tarea-en-vivo-6",
-        "projectPath": "c:\\Users\\enrri\\Documents\\Tareas_del_itla\\Tarea-en-vivo-6\\Tarea-en-vivo-6.csproj",
+        "projectPath": "C:\\Users\\enrri\\Documents\\Tareas_del_itla\\Tarea-en-vivo-6\\Tarea-en-vivo-6.csproj",
         "packagesPath": "C:\\Users\\enrri\\.nuget\\packages\\",
-        "outputPath": "c:\\Users\\enrri\\Documents\\Tareas_del_itla\\Tarea-en-vivo-6\\obj\\",
+        "outputPath": "C:\\Users\\enrri\\Documents\\Tareas_del_itla\\Tarea-en-vivo-6\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\enrri\\AppData\\Roaming\\NuGet\\NuGet.Config",
