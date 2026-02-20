@@ -1,14 +1,14 @@
 ﻿Console.WriteLine("Calculadora de Edad Exacta\n");
 Console.WriteLine("Ingrese su fecha de nacimiento año, mes, dia");
-string fechaTexto=Console.ReadLine();
+string fechaTexto = Console.ReadLine();
 DateTime fechaNacimiento = DateTime.Parse(fechaTexto);
 DateTime fechaActual = DateTime.Now;
 TimeSpan diferencia = fechaActual - fechaNacimiento;
 Console.WriteLine($"\nTienes {diferencia.Days} dias de vidas");
 
-Console.WriteLine("\nEl Corrector de Nombres");
+Console.WriteLine("\nEl Corrector de Nombres\n");
 Console.WriteLine("Escriba su nombre completo");
-string? Nombre = Console.ReadLine();
+string Nombre = Console.ReadLine();
 string nombreLimpio = Nombre.Trim().ToUpper();
 Console.WriteLine($"\nBienvenido {nombreLimpio}");
 
